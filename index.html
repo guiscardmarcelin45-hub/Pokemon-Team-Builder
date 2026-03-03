@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content ="width-device-width, initial-scale=1.0">
+        <title>Pokemon Team Builder</title>       
+    </head>
+    <body>
+        <h2>Pokemon Team Builder</h2>
+        <div>
+            <label for="pokeInput"><strong>Name or ID</strong></label><br />
+            <input id="pokeInput" type="text" placeholder="e.g. 6 or charizard" />
+            <button id="findBtn">Find</button>
+        </div>
+
+        <hr />
+
+        <div id="status" aria-live=""polite></div>
+
+        <div id="pokemonView" style="display:none;">
+
+        <h3 id="pokeName"></h3>
+
+        <img id ="pokeImg" alt="Pokemon sprite" width="200" />
+
+        <div style="margin-top:10px;">
+            <audio id="pokeAudio" controls></audio>
+            <div id="audioFallback" style="margin-top:6px;"></div>
+            </div>
+
+
+        <h4>Choose 4 moves:</h4>
+        <div style="display:flex; gap:16px; flex-wrap:wrap;">
+            <div>
+            <select id="move1"></select><br />
+            <select id="move2"></select>
+            </div>
+            <div>
+            <select id="move3"></select><br />
+            <select id="move4"></select>
+            </div>
+        </div>
+
+        <div style="margin-top:12px;">
+
+        
+            <button id="addBtn">Add to team</button>
+            </div>
+        </div>
+
+         <hr />
+
+
+            <h3>My Team</h3>
+
+            <div id="teamEmpty">No pokemon added yet.</div>
+
+            <table id="teamTable" border="1" cellpadding="8" style="border-collapse:collapse; width:100%; display:none;">
+                <thead>
+                    <tr>
+                        <th>Pokemon</th>
+                        <th>Moves</th>
+                    </tr>
+                    </thead>
+            <tbody id="teamBody"></tbody>
+            </table>
+            <script src="app.js"></script>
+    </body>
+</html>
